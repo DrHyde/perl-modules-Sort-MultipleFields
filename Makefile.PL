@@ -1,8 +1,10 @@
 use ExtUtils::MakeMaker;
 WriteMakefile(
     NAME         => 'Sort::MultipleFields',
-    META_MERGE => {
+    META_ADD => {
         license => 'open_source',
+},
+META_MERGE => {
         resources => {
             repository => 'https://github.com/DrHyde/perl-modules-Sort-MultipleFields',
             bugtracker => 'https://github.com/DrHyde/perl-modules-Sort-MultipleFields/issues'
